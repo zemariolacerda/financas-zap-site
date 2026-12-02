@@ -1,0 +1,8 @@
+:root { color-scheme: light dark; --bg: #fff; --fg: #1d1d1f; --muted: #555; }
+@media (prefers-color-scheme: dark) { :root { --bg: #16171a; --fg: #ececec; --muted: #a8a8a8; } }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 48px 16px; }
+h1 { font-size: 1.8rem; margin-bottom: .25rem; }
+h2 { font-size: 1.15rem; margin-top: 2rem; }
+.muted { color: var(--muted); }
+a { color: inherit; }

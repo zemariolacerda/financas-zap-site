@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Política de Privacidade</h1>
+<p class="muted">financas-zap · atualizada em 2 de dezembro de 2026</p>
+
+<h2>Quem usa</h2>
+<p>O financas-zap é um aplicativo pessoal. Ele roda no computador do seu dono, José Mario Lacerda, e só ele o usa. Não há outros usuários, cadastro público nem venda do aplicativo.</p>
+
+<h2>Que dados do Google o aplicativo acessa</h2>
+<p>O aplicativo pede uma única permissão: <code>https://www.googleapis.com/auth/gmail.readonly</code>, que permite apenas ler e-mails.</p>
+<p>Com ela, o aplicativo busca e lê e-mails e anexos em PDF do dono para:</p>
+<ul>
+<li>encontrar contas e boletos (valor, vencimento e linha digitável);</li>
+<li>responder perguntas que o próprio dono faz, por exemplo "quando vence a apólice do seguro do carro?".</li>
+</ul>
+<p>O aplicativo nunca envia, responde, apaga, arquiva, move nem marca e-mails. O código bloqueia qualquer pedido ao Gmail que não seja de leitura.</p>
+
+<h2>Onde os dados ficam</h2>
+<p>As informações extraídas dos e-mails ficam guardadas no computador do dono. O token de acesso ao Google fica cifrado (AES-256-GCM), em um arquivo que só o usuário do dono pode ler.</p>
+
+<h2>Com quem os dados são compartilhados</h2>
+<p>Os dados não são vendidos, não são usados para publicidade e não são lidos por outras pessoas.</p>
+<p>Para atender um pedido do dono, trechos de e-mails podem passar por dois serviços:</p>
+<ul>
+<li><strong>Claude (Anthropic)</strong>, o modelo de IA que interpreta a pergunta do dono e monta a resposta;</li>
+<li><strong>Telegram</strong>, por onde a resposta e os avisos de contas chegam ao próprio dono.</li>
+</ul>
+<p>Esses trechos são enviados só quando o dono pede algo, e só o necessário para aquela tarefa.</p>
+
+<h2>Uso Limitado</h2>
+<p>O uso e a transferência de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
+
+<h2>Como revogar o acesso</h2>
+<p>O dono pode tirar o acesso a qualquer momento em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, ou rodando <code>npm run cli -- gmail-logout</code>, que revoga a permissão e apaga o token.</p>
+
+<h2>Contato</h2>
+<p>zemariolacerda@gmail.com</p>
+</main>
+</body>
+</html>
